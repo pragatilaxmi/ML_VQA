@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="24.8.8">
+  <diagram name="Page-1" id="qszQJ6fXWZ4N4_oq-Gis">
+    <mxGraphModel dx="1690" dy="607" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-1" value="Start" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-147" y="22" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-2" value="Image + Question" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-147" y="123" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-3" value="Image processing" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-147" y="214" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-4" value="VGG16 Feature Extraction" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-147" y="298" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-5" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.402;exitY=1.053;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Wu4LSiGrI4f2o4Xlm21z-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-151" y="126" as="sourcePoint" />
+            <mxPoint x="-99" y="123" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-7" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.402;exitY=1.053;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-93" y="180" as="sourcePoint" />
+            <mxPoint x="-93" y="218" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-9" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.402;exitY=1.053;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-90" y="260" as="sourcePoint" />
+            <mxPoint x="-90" y="298" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-12" value="Image Feature Dimensionality Reduction" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="172" y="294" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-13" value="Question Preprocessing" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-147" y="393" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-14" value="Question Processing with LSTM" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="172" y="385" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-15" value="Feature Concatenation (Image + Question Features)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="172" y="482" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-16" value="Dense Layers with ReLU and Dropout for Fusion" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="577" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-17" value="Answer Prediction with Softmax" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-18" value="End" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="172" y="763" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-19" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-19" y="320" as="sourcePoint" />
+            <mxPoint x="170" y="320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="93" y="324" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-20" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-23" y="413" as="sourcePoint" />
+            <mxPoint x="166" y="413" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="89" y="417" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-21" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.402;exitY=1.053;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-87.5" y="354" as="sourcePoint" />
+            <mxPoint x="-87.5" y="392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-25" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="231" y="450" as="sourcePoint" />
+            <mxPoint x="231" y="479" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-26" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="231" y="542" as="sourcePoint" />
+            <mxPoint x="231" y="576" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-27" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="231" y="732" as="sourcePoint" />
+            <mxPoint x="231" y="763" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-28" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="229" y="636" as="sourcePoint" />
+            <mxPoint x="231" y="666" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wu4LSiGrI4f2o4Xlm21z-29" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="236" y="356" as="sourcePoint" />
+            <mxPoint x="236" y="387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
